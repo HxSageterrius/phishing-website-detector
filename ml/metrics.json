@@ -1,0 +1,60 @@
+{
+  "dataset": "UCI Phishing Websites (archive.ics.uci.edu, dataset 327)",
+  "samples_total": 11055,
+  "samples_phishing": 4898,
+  "samples_legitimate": 6157,
+  "features_used": [
+    "having_IP_Address",
+    "URL_Length",
+    "Shortining_Service",
+    "having_At_Symbol",
+    "double_slash_redirecting",
+    "Prefix_Suffix",
+    "having_Sub_Domain",
+    "port",
+    "HTTPS_token"
+  ],
+  "n_features": 9,
+  "test_size": 2211,
+  "random_state": 42,
+  "best_model": "RandomForest",
+  "random_forest": {
+    "model": "RandomForest",
+    "accuracy": 0.7417,
+    "precision": 0.6841,
+    "recall": 0.7755,
+    "f1": 0.7269,
+    "confusion_matrix": {
+      "true_negatives": 880,
+      "false_positives": 351,
+      "false_negatives": 220,
+      "true_positives": 760
+    }
+  },
+  "logistic_regression": {
+    "model": "LogisticRegression",
+    "accuracy": 0.7101,
+    "precision": 0.6821,
+    "recall": 0.648,
+    "f1": 0.6646,
+    "confusion_matrix": {
+      "true_negatives": 935,
+      "false_positives": 296,
+      "false_negatives": 345,
+      "true_positives": 635
+    }
+  },
+  "reference_30_features": {
+    "model": "RandomForest-30-features (reference only)",
+    "accuracy": 0.9769,
+    "precision": 0.9804,
+    "recall": 0.9673,
+    "f1": 0.9738,
+    "confusion_matrix": {
+      "true_negatives": 1212,
+      "false_positives": 19,
+      "false_negatives": 32,
+      "true_positives": 948
+    }
+  }
+}
